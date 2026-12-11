@@ -1,2 +1,4 @@
 .vscode/
 .zed/
+.venv/
+__pycache__/
